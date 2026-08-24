@@ -15,31 +15,26 @@ Both extensions are enabled by default. They validate the server's model ownersh
 
 ## Install from GitHub
 
-Replace `OWNER` with the GitHub account or organization containing this repository.
-
 Install both providers:
 
 ```bash
-omp plugin install github:OWNER/omp-plugins
+omp plugin install github:fjanicki/omp-plugins
 ```
 
 Install only MTPLX:
 
 ```bash
-omp plugin install 'github:OWNER/omp-plugins[mtplx]'
+omp plugin install 'github:fjanicki/omp-plugins[mtplx]'
 ```
 
 Install only oMLX:
 
 ```bash
-omp plugin install 'github:OWNER/omp-plugins[omlx]'
+omp plugin install 'github:fjanicki/omp-plugins[omlx]'
 ```
 
-Pin a release:
-
-```bash
-omp plugin install 'github:OWNER/omp-plugins#v0.1.0'
-```
+The default installation enables both provider features. The bracket form limits
+the installation to the named feature.
 
 Restart OMP after installing extension modules.
 
@@ -85,7 +80,7 @@ oMLX authentication resolves `OMLX_API_KEY` first, then reads `auth.api_key` fro
 ## Local development
 
 ```bash
-git clone https://github.com/OWNER/omp-plugins.git
+git clone https://github.com/fjanicki/omp-plugins.git
 omp plugin link ./omp-plugins
 omp plugin list
 ```
@@ -103,10 +98,10 @@ bun run check
 
 ## Updating
 
-OMP updates direct Git installs by reinstalling the desired ref:
+Re-run the install command to update to the latest pushed revision:
 
 ```bash
-omp plugin install 'github:OWNER/omp-plugins#v0.2.0'
+omp plugin install github:fjanicki/omp-plugins
 ```
 
 ## Security
